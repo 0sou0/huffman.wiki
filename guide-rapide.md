@@ -1,7 +1,7 @@
 
 # process pour collaborer ensemble (peut etre ameliorer, ouvert a la discussion)
 
-1. Créer une nouvelle branche pour sa feature `git checkout -bnameofbranch`
+1. Créer une nouvelle branche pour sa feature `git checkout -b name-of-branch`
 ex : git checkout -b improve-compression-arbre-quaternaire
 
 > 👩‍💻👨‍💻 - coder sa feature sur sa branche 👩‍💻👨‍💻
